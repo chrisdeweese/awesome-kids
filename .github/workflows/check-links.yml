@@ -1,0 +1,48 @@
+name: Check links
+
+on:
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'CONTRIBUTING.md'
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'CONTRIBUTING.md'
+      - 'scripts/check-links.mjs'
+      - '.github/workflows/check-links.yml'
+  schedule:
+    - cron: '23 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out the guide
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Use the base branch checker for submissions
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Check links in README and contributing guide
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            node trusted/scripts/check-links.mjs
+          else
+            node scripts/check-links.mjs
+          fi
