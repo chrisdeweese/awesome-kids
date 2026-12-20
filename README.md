@@ -96,6 +96,7 @@ Start here if you only want a short list.
 - [Chrome Music Lab](https://musiclab.chromeexperiments.com/) - Free, playful music experiments for rhythm, melody, sound, and composition.
 - [Instructables Teachers](https://www.instructables.com/teachers/) - Maker projects and lesson ideas. Quality varies, so adults should pre-screen supplies, tools, and difficulty.
 - [Makey Makey](https://makeymakey.com/) - Hands-on invention kit that lets kids turn everyday objects into computer inputs. Paid hardware, but many free project ideas.
+- [DrawMini](https://drawmini.com) - Free Paint 11 style drawing app in the browser for people without Windows, on Mac, Linux and Chromebook. No account, no AI, no tracking, work saved locally, with PNG export and layered projects.
 - [Sketchbook](https://www.sketchbook.com/) - Drawing app for older kids and teens who want a capable digital sketching tool without heavy complexity.
 - [GarageBand](https://www.apple.com/mac/garageband/) - Free Apple music creation app on Mac and iOS. Excellent for audio projects, podcasts, and composition.
 
