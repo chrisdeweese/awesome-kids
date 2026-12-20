@@ -10,6 +10,7 @@ const ignoredHosts = new Set([
 
 const knownAutomatedBlocks = new Map([
   ["education.minecraft.net", new Set([503])],
+  ["learninglab.si.edu", new Set([403])],
   ["thekidshouldseethis.com", new Set([403])],
   ["www.amnh.org", new Set([403])],
   ["www.canva.com", new Set([403])],
