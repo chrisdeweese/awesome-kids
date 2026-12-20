@@ -42,6 +42,7 @@ Start here if you only want a short list.
 - [Toca Boca](https://tocaboca.com/) - Open-ended pretend play apps, especially Toca Boca World. Good for creativity and storytelling; review purchases and in-app store settings before handing it over.
 - [Sesame Street](https://www.sesamestreet.org/) - Free videos, games, printables, and family resources around early learning, feelings, routines, and kindness.
 - [ABCya](https://www.abcya.com/) - Grade-banded educational games from pre-K through grade 6. Useful for quick practice; adults should watch ads and subscription prompts.
+- [Name Tracing](https://nametracing.org/) - Free, no-login printable name tracing and cursive handwriting worksheet generator for ages 3-8, with customizable letter styles and PDF/PNG export. Supported by minimal ads.
 
 ## Reading And Language
 
