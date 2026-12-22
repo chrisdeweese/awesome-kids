@@ -88,6 +88,7 @@ Start here if you only want a short list.
 - [Google Arts & Culture](https://artsandculture.google.com/) - Museums, art, history, and culture in explorable formats. Good for older kids and project research.
 - [Smithsonian Learning Lab](https://learninglab.si.edu/) - Free Smithsonian collections and activities for teachers, families, and curious older kids.
 - [OLogy](https://www.amnh.org/explore/ology) - American Museum of Natural History's science site for kids, covering anthropology, astronomy, biodiversity, Earth science, and more.
+- [Coal in the Snow](https://coalinthesnow.org/) - Free English and Chinese history stories for ages 7-12 about people from other countries who helped China, with pinyin, printable versions, lesson plans, and numbered sources. No ads or accounts. Some stories involve war or epidemics, so adults should preview them.
 
 ## Creativity, Making, And Design
 
