@@ -88,6 +88,7 @@ Start here if you only want a short list.
 - [Google Arts & Culture](https://artsandculture.google.com/) - Museums, art, history, and culture in explorable formats. Good for older kids and project research.
 - [Smithsonian Learning Lab](https://learninglab.si.edu/) - Free Smithsonian collections and activities for teachers, families, and curious older kids.
 - [OLogy](https://www.amnh.org/explore/ology) - American Museum of Natural History's science site for kids, covering anthropology, astronomy, biodiversity, Earth science, and more.
+- [Bubble Ocean Friends](https://apps.apple.com/us/app/bubble-ocean-friends/id6835361966) - Offline marine-life adventure and spoken animal guide for ages 6-8 across 13 ocean zones and 64 stages. Kids greet 37 sea creatures without eating smaller fish or hitting game-over screens, then hear each species read aloud in English, Japanese, and Korean. One-time purchase on iOS ($0.99) and [Android](https://play.google.com/store/apps/details?id=com.yong076.oceanfriends) ($3.69) with a free [browser preview](https://ocean-friends.vercel.app/), no ads, no in-app purchases, no account, and no personal data collection.
 
 ## Creativity, Making, And Design
 
