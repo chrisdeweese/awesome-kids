@@ -53,6 +53,7 @@ Start here if you only want a short list.
 - [Duolingo ABC](https://www.duolingo.com/abc) - Free early reading app focused on letters, phonics, and beginning reading.
 - [Start with a Book](https://www.startwithabook.org/) - Reading Rockets sister site with themed booklists and hands-on activities for building background knowledge.
 - [Colorin Colorado](https://www.colorincolorado.org/) - Free bilingual literacy guidance for English language learners, families, and educators.
+- [Paku-Paku!](https://arcade.delx.ai/en/game/paku/) - Free browser game for ages 4+ where children cook Japanese dishes, hear 40 spoken words, and trace all 46 hiragana in stroke order. No ads, account, or purchases. A first taste of Japanese, not a course; voices and art were made with AI.
 
 ## Math And Logic
 
