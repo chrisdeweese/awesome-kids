@@ -116,6 +116,7 @@ Start here if you only want a short list.
 - [Google Family Link](https://families.google/familylink/) - Parent controls for compatible Android and Chromebook devices, including app approvals, time limits, web controls, account settings, and location.
 - [Apple Screen Time](https://support.apple.com/en-us/105121) - Built-in parental controls for iPhone, iPad, and Mac, including app limits, content restrictions, communication safety, purchases, and web content settings.
 - [Microsoft Family Safety](https://www.microsoft.com/en-us/microsoft-365/family-safety) - Family tools for Windows, Xbox, Microsoft Edge, screen time, activity reporting, and location.
+- [Kidsplorer](https://kidsplorer.com/) - Windows browser for ages 6–12 that opens only sites a parent approves. The free plan allows 10 active sites.
 - [YouTube Kids](https://www.youtubekids.com/) - Safer than open YouTube, but not a babysitter. Use approved-content mode for younger kids and review watch history.
 
 ## Use With Care
