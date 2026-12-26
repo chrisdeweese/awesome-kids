@@ -64,6 +64,7 @@ Start here if you only want a short list.
 - [Brilliant](https://brilliant.org/) - Interactive math, logic, and science courses for older kids and teens. Paid; best for motivated learners who like puzzles and explanations.
 - [Polypad](https://polypad.amplify.com/) - Virtual math manipulatives for fractions, geometry, algebra, probability, and patterns. Useful for teachers, homeschoolers, and visual explanations.
 - [Bella and Pan](https://bellaandpan.com) - Offline arithmetic adventure for kindergarten through grade 5. On iPhone and iPad, children can turn over a problem card to see each step. One purchase, with no ads or subscriptions.
+- [Twin Beacons](https://lz020316.github.io/sundial-strait/beacons/) - Free least common multiple practice for ages 10-12 in English and Indonesian. Predict when two lighthouses will flash together, then try three puzzles with hints.
 
 ## Coding, AI, And Computer Science
 
