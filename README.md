@@ -42,6 +42,7 @@ Start here if you only want a short list.
 - [Toca Boca](https://tocaboca.com/) - Open-ended pretend play apps, especially Toca Boca World. Good for creativity and storytelling; review purchases and in-app store settings before handing it over.
 - [Sesame Street](https://www.sesamestreet.org/) - Free videos, games, printables, and family resources around early learning, feelings, routines, and kindness.
 - [ABCya](https://www.abcya.com/) - Grade-banded educational games from pre-K through grade 6. Useful for quick practice; adults should watch ads and subscription prompts.
+- [ABC Jam](https://magesticanstudios.com/abc-jam.html) - Free browser game from age 3. Every letter a child presses is said aloud and plays a note, and a voice helps with letter order and first words. It has no ads, account or chat. The voices and pictures were made with AI. The rest of the site also has games for older players.
 
 ## Reading And Language
 
