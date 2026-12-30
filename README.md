@@ -64,6 +64,7 @@ Start here if you only want a short list.
 - [Brilliant](https://brilliant.org/) - Interactive math, logic, and science courses for older kids and teens. Paid; best for motivated learners who like puzzles and explanations.
 - [Polypad](https://polypad.amplify.com/) - Virtual math manipulatives for fractions, geometry, algebra, probability, and patterns. Useful for teachers, homeschoolers, and visual explanations.
 - [Bella and Pan](https://bellaandpan.com) - Offline arithmetic adventure for kindergarten through grade 5. On iPhone and iPad, children can turn over a problem card to see each step. One purchase, with no ads or subscriptions.
+- [练学宝 SkillXM](https://skillxm.cn) - Chinese-language primary-school practice (ages 6-12) for arithmetic, pinyin, and Chinese character handwriting tracing, with printable worksheets for teachers and parents. Freemium: core tools free without registration, optional membership from ¥2.9/month; best for Chinese-speaking families and Mandarin learners.
 
 ## Coding, AI, And Computer Science
 
